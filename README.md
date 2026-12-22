@@ -1,5 +1,7 @@
 # Natural Language Processing
 
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/) [![NLP](https://img.shields.io/badge/Coursework-IUST%20%2F%20CS224n-informational.svg)]()
+
 Coursework, implementations, written mathematical derivations, and end-to-end final project for **Natural Language Processing** (Spring 2021, Iran University of Science and Technology — Dr. Sauleh Eetemadi, assignments adapted from Stanford CS224n).
 
 ## Repository Structure
@@ -24,3 +26,8 @@ To run the Final Project pipeline directly and regenerate all data, models, logs
 cd FinalProject
 python run.py
 ```
+
+## License & Contact
+
+- **License:** See repository `LICENSE` file (if present); otherwise all rights reserved for educational/portfolio viewing.
+- **Author:** [Alireza Sepehri](https://github.com/AlirezasDev) · [LinkedIn](https://www.linkedin.com/in/alsep/) · [alsep.ir](https://alsep.ir)
