@@ -1,0 +1,9 @@
+feature,train_acc,dev_acc,test_acc
+sentence_length,0.6781,0.65,0.7
+word_length,1.0,1.0,1.0
+parse_only,0.5437,0.475,0.6
+words,1.0,1.0,1.0
+lexicalized_parse,1.0,1.0,1.0
+word_bigrams,1.0,1.0,1.0
+word2vec,1.0,1.0,1.0
+word2vec_bigram,1.0,1.0,1.0

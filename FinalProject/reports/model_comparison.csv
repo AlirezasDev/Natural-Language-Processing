@@ -1,0 +1,4 @@
+architecture,train_acc,dev_acc,test_acc
+LogisticRegression (Word2Vec+Parse),1.0,1.0,1.0
+MLP (Word2Vec+Parse),1.0,1.0,1.0
+Transformer Self-Attention Classifier,0.9719,0.95,1.0

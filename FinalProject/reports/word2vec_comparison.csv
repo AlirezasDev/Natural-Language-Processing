@@ -1,0 +1,21 @@
+shared_word,science_tech_neighbors,sports_news_neighbors,neighbor_overlap
+a,"new, unveiled, nasa","playoff, berth, sheet",0.0
+according,"latest, summary, james","latest, summary, teams",0.667
+an,"software, teams, designed","intense, following, cricket",0.0
+analysts,"data, official, reviewed","highlighted, data, fast",0.333
+analytics,"graph, time, careful","time, careful, real",0.667
+and,"benchmarks, performance, error","benchmarks, trends, careful",0.333
+at,"eth, researchers, cern","performance, half, harbor",0.0
+before,"preparation, every, major","every, major, event",0.667
+benchmarks,"performance, trends, seasonal","trends, seasonal, performance",1.0
+careful,"preparation, before, every","preparation, analytics, before",0.667
+compare,"seasonal, trends, morning","seasonal, morning, trends",1.0
+conditions,"pressure, under, essential","pressure, high, under",0.667
+consistency,"emphasized, experts, precision","precision, emphasized, experts",1.0
+continues,"strategy, shape, modern","strategy, shape, modern",1.0
+data,"analysts, reviewed, official","reviewed, analysts, official",1.0
+during,"controlled, laboratory, percent","record, dynamo's, scoring",0.0
+emphasized,"experts, consistency, precision","experts, consistency, precision",1.0
+essential,"under, pressure, remain","remain, under, high",0.667
+event,"major, every, before","major, every, before",1.0
+every,"major, event, before","major, event, before",1.0

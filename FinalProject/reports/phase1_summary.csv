@@ -1,0 +1,3 @@
+label,documents,sentences,words,unique_words,shared_unique,non_shared_unique
+science_tech,200,1200,20390,228,63,165
+sports_news,200,1200,21203,208,63,145

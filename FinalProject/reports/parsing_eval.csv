@@ -1,0 +1,11 @@
+sample_id,sentence,gold_heads,pred_heads,uas
+1,researchers unveiled new system,"[2, 0, 4, 2]","[2, 0, 2, 3]",0.5
+2,scientists calibrated the observatory,"[2, 0, 4, 2]","[2, 0, 2, 3]",0.5
+3,engineers designed efficient chip,"[2, 0, 4, 2]","[2, 0, 2, 3]",0.5
+4,the team secured victory,"[2, 3, 0, 3]","[2, 3, 0, 3]",1.0
+5,star striker scored twice,"[2, 3, 0, 3]","[2, 3, 0, 3]",1.0
+6,fans packed central stadium,"[2, 0, 4, 2]","[2, 0, 2, 3]",0.5
+7,coach praised defensive discipline,"[2, 0, 4, 2]","[2, 0, 2, 3]",0.5
+8,analysts highlighted fast play,"[2, 0, 4, 2]","[2, 0, 2, 3]",0.5
+9,goalkeeper delivered five saves,"[2, 0, 4, 2]","[2, 0, 2, 3]",0.5
+10,experts emphasized strict consistency,"[2, 0, 4, 2]","[2, 0, 2, 3]",0.5

@@ -1,0 +1,8 @@
+=== Generated Samples (science_tech) ===
+  1. software teams released an open source photonic routing system that improves spectral resolution by 27 percent during controlled
+  2. climate modelers combined satellite infrared spectrometer observatory to measure subtle variations in gravitational lensing
+  3. experts emphasized that consistency precision and teamwork remain essential under high pressure conditions
+=== Generated Samples (sports_news) ===
+  1. head coach marco rossi praised the defensive discipline of rovers following an intense volleyball matchup against sharks
+  2. goalkeeper lucas silva will return to full training ahead of sunday's basketball tournament
+  3. head coach marco rossi praised the defensive discipline of falcons following an intense basketball matchup against rangers

@@ -1,0 +1,7 @@
+doc_id,true_label,top_attended_tokens
+sports_news_0030,sports_news,"confirmed:0.0549, that:0.0531, updates:0.0528, injury:0.0507, point:0.0478"
+science_tech_0028,science_tech,"photonic:0.0577, new:0.0547, routing:0.0542, a:0.051, unveiled:0.0498"
+sports_news_0095,sports_news,"jordan:0.0486, hayes:0.0473, goalkeeper:0.0449, goalkeeper:0.0449, elena:0.0447"
+sports_news_0193,sports_news,"and:0.0561, veteran:0.0558, midfield:0.0541, pitcher:0.053, control:0.053"
+sports_news_0182,sports_news,"head:0.0441, coach:0.0437, will:0.0435, updates:0.043, injury:0.0428"
+science_tech_0055,science_tech,"a:0.047, a:0.047, study:0.0446, study:0.0446, peer:0.0429"
