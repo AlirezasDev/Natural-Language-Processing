@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+
+# Generated large binaries/caches (reproducible via FinalProject/run.py)
+FinalProject/data/
+FinalProject/models/
+FinalProject/logs/
+FinalProject/run.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
